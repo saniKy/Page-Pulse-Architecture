@@ -1,0 +1,6 @@
+{
+  "name": "Page Pulse Architecture Docs",
+  "description": "Production-grade architecture documentation for Page Pulse URL Audit Service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
